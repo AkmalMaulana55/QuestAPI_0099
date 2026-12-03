@@ -65,7 +65,6 @@ fun EntrySiswaScreen(
                 .verticalScroll(rememberScrollState())
                 .fillMaxWidth()
         )
-
     }
 }
 
